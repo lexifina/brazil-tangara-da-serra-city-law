@@ -1,0 +1,85 @@
+{
+ "country": {
+  "code": "BR-MT-TANGARA-DA-SERRA",
+  "name": "Tangará da Serra",
+  "slug": "brazil-tangara-da-serra-city",
+  "lang": "pt",
+  "tz": "America/Cuiaba",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Tangará da Serra (SAPL)",
+   "email": "sapl@tangaradaserra.mt.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Tangará da Serra, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.tangaradaserra.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Tangará da Serra, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.tangaradaserra.mt.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Tangará da Serra, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.tangaradaserra.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "1 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2025-00328": {
+   "label": "Lei Complementar nº 328, de 23 de janeiro de 2025",
+   "title": "REPRISTINA DISPOSITIVOS DA LEI COMPLEMENTAR N.º 141, DE 01 DE SETEMBRO DE 2009, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-01-23",
+   "published": null,
+   "url": "https://sapl.tangaradaserra.mt.leg.br/norma/5",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2025-00328",
+   "short": "LC 328/2025",
+   "title": "Lei Complementar nº 328, de 23 de janeiro de 2025",
+   "url": "https://sapl.tangaradaserra.mt.leg.br/norma/5",
+   "first_law": "lc-2025-00328",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-23",
+     "source_url": "https://sapl.tangaradaserra.mt.leg.br/media/sapl/public/normajuridica/2025/5/328_aut_331_plc_02_2025_repristina_dispositivos_da_lei_complementar_n_141_2009.pdf",
+     "sha256": "e78a13da5c36208bbc29350713bcf3421a38f292a2731e2c807d9894c3beaad7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR N.º 328, DE 23 DE JANEIRO DE 2025.\nREPRISTINA DISPOSITIVOS DA LEI COMPLEMENTAR N.º 141, DE 01 DE SETEMBRO DE 2009, E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL: Faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam repristinados os artigos 50, 53 e 54 da Lei Complementar n.º 141, de 01 de setembro de 2009, que criou e regulamentou os cargos de Secretário Municipal de Turismo e Coordenador de Turismo e Eventos, anteriormente extinto pela Lei Complementar n.º 241, de 23 de dezembro de 2019.\n§ 1º O cargo de \"Secretário Municipal de Turismo\", passa a ser denominado \"Secretário Municipal de Cultura e Turismo\".\n§ 2º O cargo de \"Coordenador de Turismo e Eventos\", passa a ser denominado \"Coordenador de Turismo\".\n§ 3º O art. 50, da Lei Complementar n.º 141, de 01 de setembro de 2009, repristinado no caput deste artigo passa a vigorar com a seguinte redação:\n"
+      },
+      "art-0050": {
+       "label": "Art. 50",
+       "kind": "article",
+       "text": "Art. 50 Fica criada na Estrutura Organizacional do Poder Executivo do Município de Tangará da Serra/MT, a Secretaria Municipal de Cultura e Turismo, com codificação de nº 14.\nArt. 2° Esta lei entra em vigor na data de sua publicação, revogando-se a Lei Complementar n.º 241, de 23 de dezembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 328, de 23 de janeiro de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
