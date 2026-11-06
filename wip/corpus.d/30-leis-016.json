@@ -1,0 +1,244 @@
+{
+ "country": {
+  "code": "BR-MT-TANGARA-DA-SERRA",
+  "name": "Tangará da Serra",
+  "slug": "brazil-tangara-da-serra-city",
+  "lang": "pt",
+  "tz": "America/Cuiaba",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Tangará da Serra (SAPL)",
+   "email": "sapl@tangaradaserra.mt.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Tangará da Serra, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.tangaradaserra.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Tangará da Serra, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.tangaradaserra.mt.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Tangará da Serra, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.tangaradaserra.mt.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "2 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-07003": {
+   "label": "Lei nº 7.003, de 22 de setembro de 2025",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DO CONSELHO MUNICIPAL DOS DIREITOS DA PESSOA COM DEFICIÊNCIA DO MUNICÍPIO DE TANGARÁ DA SERRA, ESTADO DE MATO GROSSO, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-09-22",
+   "published": null,
+   "url": "https://sapl.tangaradaserra.mt.leg.br/norma/688",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07000": {
+   "label": "Lei nº 7.000, de 11 de setembro de 2025",
+   "title": "DISPÕE SOBRE A CONSOLIDAÇÃO DAS LEIS 3134,DE 09 DE JUNHO DE 2009 E LEI ORDINÁRIA N.º6.988, DE 05 DE SETEMBRO DE 2025 E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-09-11",
+   "published": null,
+   "url": "https://sapl.tangaradaserra.mt.leg.br/norma/687",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-07003",
+   "short": "Lei 7003/2025",
+   "title": "Lei nº 7.003, de 22 de setembro de 2025",
+   "url": "https://sapl.tangaradaserra.mt.leg.br/norma/688",
+   "first_law": "lei-2025-07003",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-22",
+     "source_url": "https://sapl.tangaradaserra.mt.leg.br/media/sapl/public/normajuridica/2025/688/7003_aut_6864_17_09_2025_pl_285_conselho_municipal_dos_direitos_da_pessoa_com_deficiencia.pdf",
+     "sha256": "9ae7d32bcbcb9dbe3454eb25cfa940fc1c879effc26a81772ef3a5cda89e88ab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI ORDINÁRIA N.º 7.003, DE 22 DE SETEMBRO DE 2025.\nDISPÕE SOBRE A CRIAÇÃO DO CONSELHO MUNICIPAL DOS DIREITOS DA PESSOA COM DEFICIÊNCIA DO MUNICÍPIO DE TANGARÁ DA SERRA, ESTADO DE MATO GROSSO, E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I CONSELHO MUNICIPAL DOS DIREITOS DA PESSOA COM DEFICIÊNCIA\n## Seção I Da Criação, Objetos e Competência\nArt. 1º Fica criado o Conselho Municipal dos Direitos da Pessoa com Deficiência, órgão colegiado de assessoramento, consultivo, deliberativo, controlador das ações, de caráter permanente, paritário e consultivo em todos os níveis das políticas públicas no âmbito municipal, vinculado a Secretaria Municipal de Assistência Social.\nParágrafo único. A Secretaria Municipal de Assistência Social deve-rá, dentro das suas condições, dar suporte quanto à estrutura física e funcional do conselho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Conselho Municipal dos Direitos da Pessoa com Deficiên-cia tem por finalidade promover a defesa dos direitos da pessoa com deficiência, as-segurando sua plena inclusão social e participação em todas as esferas da vida pú-blica e privada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O atendimento dos direitos das Pessoas com Deficiência no município de Tangará da Serra, Estado de Mato Grosso, será feito através de Políti-cas Sociais Básicas de Educação, Saúde, Recreação, Esporte, Cultura, Profissiona-lização e outros, assegurando-lhes em todas elas, o tratamento com dignidade e respeito à liberdade, à convivência familiar e comunitária conforme preconiza a con-venção da ONU e a Lei Federal nº 13.146/2015, de 06 de julho de 2015 - Lei Brasi-leira de Inclusão da Pessoa com Deficiência - Estatuto da Pessoa com Deficiência.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para efeitos desta lei consideram-se pessoas com deficiência aquelas que têm impedimentos de natureza física, intelectual ou sensorial, os quais, em interação com diversas barreiras, podem obstruir sua participação plena e efetiva na sociedade com as demais pessoas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A política de atendimento dos direitos das Pessoas com Defi-ciência será garantido através dos seguintes órgãos:\nI - Conselho Municipal dos Direitos das Pessoas com Deficiência.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Compete ao Conselho Municipal dos Direitos da Pessoa com Deficiência:\nI - elaborar os planos, programas e projetos da política municipal para inclusão da pessoa com deficiência e propor as providencias necessárias a sua completa implantação e ao seu adequado desenvolvimento, inclusive as pertinentes a recursos financeiros e as de caráter legislativo;\nII - estimular, incentivar e promover programas educativos e ativida-des de interesse da pessoa portadora de deficiência, para a conscientização dos seus direitos;\nIII - zelar pela efetiva implantação da política municipal para inclusão da pessoa com deficiência;\nIV - acompanhar o planejamento e avaliar a execução das políticas municipais da acessibilidade à educação, saúde, trabalho, assistência social, trans-porte, cultura, turismo, desporto, lazer, urbanismo e outras relativas à pessoa com deficiência;\nV - acompanhar a elaboração e a execução da proposta orçamentá-ria do município, sugerindo as modificações necessárias à consecução da política municipal para inclusão da pessoa com deficiência;\nVI - zelar pela efetivação do sistema descentralizado e participativo de defesa dos direitos da pessoa com deficiência;\nVII - propor a elaboração de pesquisa e estudos que visem a melho-ria da qualidade de vida da pessoa com deficiência;\nVIII - acompanhar, mediante relatórios de gestão, o desempenho dos programas e projetos da política municipal para inclusão das pessoas com defi-ciência;\nIX - manifestar-se, dentro dos limites de sua atuação, acerca da ad-ministração e condução de trabalhos de prevenção, habilitação, reabilitação e inclu-são social de entidade particular ou pública, quando houver noticia de irregularidade, expedindo, quando entender cabível, recomendação ao representante legal da enti-dade;\nX - avaliar anualmente o desenvolvimento da política municipal de atendimento especializado a pessoa com deficiência de acordo com legislação em vigor, visando à sua plena adequação;\nXI - articular a integração das entidades estatais e civis, com atua-ção vinculada à questão das pessoas com deficiência;\nXII - pronunciar, emitir parecer e prestar informação acerca de as-suntos relacionados às pessoas com deficiência;\nXIII - expedir resoluções com a finalidade de disciplinar matérias de sua competência específica;\nXIV - manter cadastro permanente e atualizado das instituições vol-tadas à defesa e proteção da pessoa com deficiência;\nXV - instalar comissões técnicas temporárias ou permanentes e/ou grupos de trabalho para melhor desempenhar as funções do Conselho, nas formas previstas no regimento;\nXVI - denunciar e investigar violações dos direitos da pessoa com deficiência ocorridos no Município de Tangará da Serra/MT;\nXVII - receber, examinar e encaminhar às autoridades competentes, petições, representações, denúncias ou reclamações de qualquer pessoa ou entida-de relativas à discriminação e ou desrespeito aos direitos das pessoas com deficiên-cia;\nXVIII - solicitar as diligências que reputar necessárias para a apura-ção dos fatos considerados lesivos aos direitos das pessoas com deficiência;\nXIX - fiscalizar a aplicação das dotações e subvenções a programas e ações especiais de defesa da pessoa com deficiência;\nXX - eleger o Presidente, o Vice-Presidente e o Secretário dentre seus membros;\nXXI - elaborar e aprovar seu Regimento Interno, a ser homologado por Decreto;\nXXII - desenvolver outras atividades correlatadas;\nXXIII - exigir dos órgãos e entidades da Administração Municipal, a prestação de informações técnicas e documentos pertinentes às atividades do con-selho.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Conselho Municipal dos Direitos da Pessoa com Deficiên-cia, realizará, sob sua coordenação, uma Conferencia Municipal, a cada 2 (dois) anos, para avaliar e propor atividades políticas da área a serem implementadas ou já efetivadas no município, garantindo sua ampla divulgação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA ESTRUTURA E FUNCIONAMENTO\n## Seção I Da Composição\nArt. 8º O Conselho Municipal dos Direitos da Pessoa com Deficiên-cia, será composto por 10 (dez) membros titulares e 10 (dez) membros suplentes.\nSendo 05 (cinco) representantes de órgãos governamentais e 05 (cinco) represen-tantes da organização da sociedade civil, para mandato de 02 (dois) anos, permitida a recondução por igual período.\nI - 05 (cinco) membros, representando o Poder Público, indicado pe-los seguintes órgãos:\na) Secretaria Municipal de Assistência Social;\nb) Secretaria Municipal de Saúde;\nc) Secretaria Municipal de Infraestrutura;\nd) Secretaria Municipal de Educação.\ne) Secretaria Municipal de Planejamento Urbano e Inovação.\nlI - Os representantes da Sociedade Civil serão oriundos de Entida-des organizadas, diretamente ligadas à defesa e garantia de direitos, e/ou ao asses-soramento, e/ou à representação e/ou ao atendimento da pessoa com deficiência, legalmente constituídas e em funcionamento há, pelo menos, um ano no município, representantes dos seguintes segmentos:\na) 01 (um) representante de Entidade Religiosa que atua na área de deficiências em geral;\nb) 01 (um) representante de Entidade que atua na área de deficiên-cia visual;\nc) 01 (um) representante de Entidade de Clubes de Serviços que atua na área de deficiências em geral;\nd) 01 (um) representante de Entidade ou Conselho Regionais de En-genharia e Arquitetura que atua na área planejamento e mobilidade urbana;\ne) 01 (um) representante de Entidade que atua na área de deficiên-cia intelectual.\n§ 1º Não havendo entidades em quantidade suficiente no município para garantir a alternância no Conselho, será permitida a recondução por quantos períodos se fizerem necessários.\n§ 2º Não havendo no município Entidades representativas dos seg-mentos estabelecidos nas alíneas a, b, c ou d, do inciso lI, a representação no Con-selho Municipal dos Direitos da Pessoa com Deficiência, deverá ser composto por pessoa com deficiência (pessoa física), da respectiva área faltante, participante ati-vamente na defesa e garantia dos direitos do seu segmento.\n§ 3º O representante da Entidade deverá preferencialmente ser pes-soa com deficiência.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A eleição das Entidades representantes de cada segmento, bem como das Pessoas com Deficiência, dar-se-á preferencialmente em Fórum pró-prio.\nParágrafo único. A Entidade eleita oficiará ao Conselho Municipal dos Direitos da Pessoa com Deficiência, informando o nome de seu titular e suplen-te.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Os representantes dos órgãos Governamentais serão indi-cados pelas Secretarias que os compõe.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Cada representante definido no art. 8º terá um suplente com plenos poderes para substituí-lo provisoriamente em suas faltas ou impedimentos, ou em definitivo, no caso de vacância da titularidade.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Para instalação e composição do primeiro colegiado de Con-selheiros, o órgão gestor responsável pelo CMDPD, no prazo máximo de 60 dias, contados da publicação da presente lei, criará comissão paritária para realização de Fórum próprio estabelecido no art.6º, dando-lhe todas as condições de realização.\n§ 1º A função do membro do Conselho é considerada de interesse publico relevante e não será remunerado.\n§ 2º Os Conselheiros titulares e seus respectivos suplentes serão nomeados por Decreto do Poder Executivo, publicado no Diário oficial.\n§ 3º Após a posse do Pleno, se dará imediatamente a eleição da di-retoria do Conselho, conduzida pelo Secretário-Executivo.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Perderá o mandato o conselheiro que:\nI - desvincular-se do órgão de origem de sua representação;\nII - faltar a três (3) reuniões consecutivas ou a cinco intercaladas sem justificativa, que deverá ser apresentada na forma prevista no regimento Inter-no;\nIII - apresentar renúncia ao conselho;\nIV - apresentar procedimento incompatível com a dignidade das fun-ções;\nV - for condenado por sentença irrecorrível em razão do cometimen-to de crime ou contravenção penal.\nParágrafo único: Nessas circunstâncias, o suplente assumirá o man-dato até o seu término, devendo a entidade ou órgão indicar um novo suplente .\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## Seção II Do Funcionamento\nArt. 14. O Conselho Municipal dos Direitos da Pessoa com Deficiên-cia será secretariado por um Secretário-Executivo, servidor do Município vinculado à Secretaria Municipal de Assistência Social, com as seguintes atribuições:\nI - Prestar suporte administrativo e gerencial ao Conselho;\nII - Organizar e coordenar as reuniões do Conselho e da Mesa Dire-tora;\nIII - Manter e organizar os documentos e registros do Conselho;\nIV - Apoiar a elaboração do plano anual e relatórios de atividades;\nV - Facilitar a comunicação entre os membros do Conselho e outras entidades.\nVI - Outras atividades correlatas, contribuindo para o bom funciona-mento do Conselho.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. A estrutura organizacional do Conselho Municipal dos Direi-tos da Pessoa com Deficiência é composta por:\nI - Plenário;\nII - Mesa Diretora, constituída por Presidente, Vice-Presidente e Se-cretário-Executivo;\nIII - Comissões Temáticas, conforme regulamentação interna.\nParágrafo único. O presidente e o vice-presidente serão eleitos entre seus membros para mandato de 02 (dois) anos, garantindo a alternância entre os segmentos Sociedade Civil e Governo.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. O Conselho terá seu funcionamento regido por Regimento Interno, que deverá ser elaborado e aprovado pelos conselheiros no prazo máximo de 90 dias em Assembleia com quórum de 50% (cinquenta por cento) mais 01 (um) de seus membros e homologado pelo Chefe do Poder Executivo, obedecendo às se-guintes normas:\nI - os conselheiros reunir-se-ão ordinariamente, uma vez por mês ou extraordinariamente quando necessário;\nII - o plenário é o órgão de deliberação máxima;\nIII - As reuniões ordinárias e extraordinárias do Conselho serão rea-lizadas com a presença de 50% mais um de seus representantes, podendo ocorrer na forma presencial ou remota;\nIV - O Conselho formalizará seus atos por meio de resoluções apro-vadas pela maioria de seus membros e publicadas no órgão de comunicação oficial do Município.\nV - Os membros titulares terão direito a voto nas reuniões deliberati-vas e o suplente somente terá direito a voto na ausência do primeiro;\nVl - O conselho poderá convidar representantes de outros órgãos e entidades, públicos ou privados, para participar de suas reuniões, porém, estes não terão direito a voto.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Esta Lei entrará em vigor a partir da data de sua publicação, revogando-se a Lei n.º 4.431, de 20 de julho de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.003, de 22 de setembro de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07000",
+   "short": "Lei 7000/2025",
+   "title": "Lei nº 7.000, de 11 de setembro de 2025",
+   "url": "https://sapl.tangaradaserra.mt.leg.br/norma/687",
+   "first_law": "lei-2025-07000",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-11",
+     "source_url": "https://sapl.tangaradaserra.mt.leg.br/media/sapl/public/normajuridica/2025/687/7000_aut_6852_10_09_2025_pl_288_consolida_leis_3134_2009_6_988_2025.pdf",
+     "sha256": "5b0ed5088ebd67961cf0d12c9a9e92582aba2defa16f3c270c0391acda6516ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI ORDINÁRIA N.º 7.000, DE 11 DE SETEMBRO DE 2025.\nDISPÕE SOBRE A CONSOLIDAÇÃO DAS LEIS 3134,DE 09 DE JUNHO DE 2009 E LEI ORDINÁRIA N.º6.988, DE 05 DE SETEMBRO DE 2025 E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A verba parlamentar de natureza indenizatória, é destinada ao pagamento de despesas relacionadas às atividades exclusivas dos parlamentares no valor de 60% do subsidio mensal dos parlamentares.\nParágrafo único. Entende-se por atividade parlamentar, todas as funções legislativas, fiscalizatórias, representativas, participativas e desenvolvimento de ações que os vereadores exercem como parte do Poder Legislativo Municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A verba parlamentar, de natureza indenizatória, será destinada a custear as seguintes despesas:\nI - as relativas a transporte: locação de veículos, contratação de serviços de táxi e moto-táxi, aplicativos de transporte, aquisição de combustível e tarifas de rodovias;\nII - a aquisição de passagens aéreas, taxa de embarque e bagagem;\nIII - a aquisição de passagens terrestres, intermunicipal e interestadual e suas respectivas taxas de embarques;\nIV - gastos efetivados com alimentação e hospedagem;\nV - as despesas com divulgação da atividade parlamentar individual, tais como a confecção de informativos impressos, faixas, outdoor´s, sites, cópias reprográficas e afins;\nVI - a contratação de consultoria técnica especializada, de pessoas físicas ou jurídicas, para subsidiar o desempenho da atividade parlamentar em questões que exijam conhecimento específico;\nVII - despesas com telefonia móvel com plano mensal contendo até 3 linhas com serviços digitais inclusos;\nVIII - toda manutenção, conserto e reposição de peças de veículos oficiais, locados, de propriedade ou posse do vereador, quando cadastrados e utilizados em atividades parlamentares, inclusive funilaria, pintura e compressor de ar condicionado, seguro veicular e franquia;\nIX - despesas referentes a inscrições de cursos, palestras e outros eventos similares de interesse da atividade parlamentar ou cursos de qualificação do mandato;\nX - despesas com postagem de correspondências e internet;\nXI - despesas com lavagem de veículos oficiais, cadastrados e de uso exclusivo dos vereadores, utilizados em atividades parlamentares.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O pagamento da verba será efetuado, até 24 horas após a entrega da prestação de contas, diretamente na conta do parlamentar, de acordo com o valor estipulado no artigo 1°.\n§1º A verba parlamentar será devida proporcionalmente aos dias efetivamente trabalhados.\n§ 2º Durante o recesso parlamentar do mês de julho, os parlamentares deverão comunicar à Presidência se permanecerão em atividade e, não havendo tal comunicação, o pagamento será proporcional aos dias trabalhados.\n§ 3° No mês de janeiro, a partir do segundo ano de cada legislatura, não haverá o pagamento da verba parlamentar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A prestação de contas da verba parlamentar de que trata esta lei, será feita mediante protocolo, junto à Presidência, do Relatório de Atividade Parlamentar constante do ANEXO I desta lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O relatório descrito no artigo anterior, deverá ser entregue até o último dia de cada mês ou até primeiro dia útil do mês subsequente.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° O Vereador perderá o direito a verba parlamentar nos afastamentos e impedimentos previstos na Lei Orgânica Municipal e Regimento Interno.\n§1º Não perde o direito ao recebimento da verba parlamentar, nos termos do caput do presente artigo, mas fica suspenso o direito enquanto perdurar o descumprimento do prazo que trata o art. 5º da presente lei.\n§2º Se constatado qualquer problema na prestação de contas, fica autorizado a retenção provisória do valor que foi contestado, no mês em curso, até decisão final.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fica vedada a exigência de quaisquer outros tipos de documentos, relatórios, dados, informações, fotografias, vídeos ou quaisquer exigências que não estejam expressos na presente lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º É facultado ao vereador a renúncia expressa e irretratável da verba parlamentar, mediante comunicado por escrito à Presidência da Câmara Municipal.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º As despesas decorrentes da execução desta lei correrão à conta do orçamento vigente, suplementando se necessário.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10°",
+       "kind": "article",
+       "text": "Art. 10° Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, em especial a lei 3134/2009 e a Lei Ordinária N.º 6.988, de 05 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.000, de 11 de setembro de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
